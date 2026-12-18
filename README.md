@@ -21,9 +21,9 @@ Actualmente estoy formándome en **Desarrollo de Aplicaciones Web (DAW)**, exper
 
 | Proyecto | Descripción |
 |---|---|
-| [**Deriva**](https://diecplaier23.github.io/Deriva/) | Herramienta web para calcular presupuestos de viajes. |
-| **Nekyora** | Proyecto web centrado en información sobre anime y manga. |
 | [**Portfolio**](https://diecplaier23.github.io/Portfolio/) | Mi espacio personal para presentar mis proyectos y evolución. |
+| [**Deriva**](https://diecplaier23.github.io/Deriva/) | Herramienta web para calcular presupuestos de viajes. |
+| [**Bot De Discord**](https://github.com/Diecplaier23/Bot-de-Discord) | Un bot de discord para poder jugar con amigos atraves de discord. |
 
 ---
 
