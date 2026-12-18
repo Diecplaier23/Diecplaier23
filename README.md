@@ -31,5 +31,6 @@ Actualmente estoy formándome en **Desarrollo de Aplicaciones Web (DAW)**, exper
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,javascript,python,css" />
 </p>
+---
 
 *Siempre aprendiendo, experimentando y construyendo.* 🚀
